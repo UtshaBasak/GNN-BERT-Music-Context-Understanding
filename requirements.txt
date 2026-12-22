@@ -27,7 +27,7 @@
 # ---- deep learning ----------------------------------------------------------
 torch==2.14.0+cu126
 torch-geometric==2.8.0.post1
-transformers==5.24.1
+transformers==5.25.0
 tokenizers==0.23.3
 safetensors==0.8.0
 
