@@ -27,20 +27,20 @@
 # ---- deep learning ----------------------------------------------------------
 torch==2.14.0+cu126
 torch-geometric==2.8.0.post1
-transformers==5.25.0
-tokenizers==0.23.3
+transformers==5.27.1
+tokenizers==1.0.1
 safetensors==0.8.0
 
 # ---- audio ------------------------------------------------------------------
-librosa==1.0.1
+librosa==1.1.0
 soundfile==0.14.0
 pretty_midi==0.2.11.post0
 
 # ---- scientific stack -------------------------------------------------------
-numpy==2.5.5
+numpy==2.6.0
 scipy==1.18.1
-pandas==3.1.1
-scikit-learn==1.9.1
+pandas==3.1.2
+scikit-learn==1.10.0
 h5py==3.16.0
 networkx==3.7
 
@@ -49,12 +49,12 @@ matplotlib==3.11.2
 seaborn==0.13.2
 
 # ---- agreement statistics (human evaluation, Task 4) ------------------------
-krippendorff==0.9.0
+krippendorff==0.11.0
 
 # ---- tooling ----------------------------------------------------------------
-PyYAML==6.0.4
-tqdm==4.70.1
+PyYAML==6.0.5
+tqdm==4.70.2
 pytest==9.2.0
 jupyter==1.1.1
-wandb==0.31.2
-yt-dlp==2026.11.23
+wandb==0.32.0
+yt-dlp==2026.12.12
